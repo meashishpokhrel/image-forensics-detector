@@ -1,0 +1,76 @@
+  features genimage_train: (20000, 79) in 391s
+  features genimage_val: (2000, 79) in 137s
+Python(92419) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92420) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92421) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92422) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92423) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92424) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features genimage_test_stable_diffusion_v_1_4: (2000, 79) in 79s
+Python(92682) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92683) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92684) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92685) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92686) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92687) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features genimage_test_stable_diffusion_v_1_5: (2000, 79) in 62s
+Python(92890) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92891) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92892) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92893) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92894) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(92895) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features genimage_test_Midjourney: (2000, 79) in 69s
+Python(93155) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93156) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93157) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93158) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93159) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93160) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features genimage_test_wukong: (2000, 79) in 89s
+Python(93464) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93465) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93466) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93467) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93468) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93469) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features genimage_test_ADM: (2000, 79) in 62s
+Python(93684) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93685) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93686) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93687) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93688) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93689) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features genimage_test_glide: (2000, 79) in 45s
+Python(93844) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93845) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93846) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93847) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93848) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(93849) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features genimage_test_VQDM: (2000, 79) in 63s
+Python(94105) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(94106) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(94107) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(94108) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(94109) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(94110) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features genimage_test_BigGAN: (2000, 79) in 52s
+    SVM C=1.0: val acc 89.00
+    SVM C=10.0: val acc 90.15
+[genimage/svm] stable_diffusion_v_1_4   acc 90.80 auc 0.9645
+[genimage/svm] stable_diffusion_v_1_5   acc 91.90 auc 0.9699
+[genimage/svm] Midjourney               acc 59.35 auc 0.6541
+[genimage/svm] wukong                   acc 88.65 auc 0.9552
+[genimage/svm] ADM                      acc 47.50 auc 0.5041
+[genimage/svm] glide                    acc 48.15 auc 0.4797
+[genimage/svm] VQDM                     acc 48.20 auc 0.4815
+[genimage/svm] BigGAN                   acc 48.05 auc 0.6066
+[genimage/xgb] stable_diffusion_v_1_4   acc 89.75 auc 0.9607
+[genimage/xgb] stable_diffusion_v_1_5   acc 90.70 auc 0.9663
+[genimage/xgb] Midjourney               acc 58.00 auc 0.5766
+[genimage/xgb] wukong                   acc 86.90 auc 0.9508
+[genimage/xgb] ADM                      acc 47.70 auc 0.4038
+[genimage/xgb] glide                    acc 46.25 auc 0.2374
+[genimage/xgb] VQDM                     acc 46.95 auc 0.3834
+[genimage/xgb] BigGAN                   acc 45.45 auc 0.2076

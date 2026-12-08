@@ -1,0 +1,19 @@
+  features cifake_train: (90000, 79) in 387s
+Python(62667) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(62668) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(62669) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(62670) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(62671) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(62672) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features cifake_val: (10000, 79) in 135s
+Python(63125) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(63126) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(63127) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(63129) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(63130) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(63131) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features cifake_test: (20000, 79) in 181s
+    SVM C=1.0: val acc 93.65
+    SVM C=10.0: val acc 93.71
+[cifake/svm] {'acc': 93.42, 'f1': 93.40681362725451, 'real_acc': 93.62, 'fake_acc': 93.22, 'n': 20000, 'auc': 0.98234429, 'ap': 0.982079033298337}
+[cifake/xgb] {'acc': 94.425, 'f1': 94.43196004993759, 'real_acc': 94.3, 'fake_acc': 94.55, 'n': 20000, 'auc': 0.987979025, 'ap': 0.9881314922521777}

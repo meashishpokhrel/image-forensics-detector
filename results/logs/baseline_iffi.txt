@@ -1,0 +1,13 @@
+  features iffi_train: (7140, 79) in 271s
+  features iffi_val: (1530, 79) in 177s
+Python(95850) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(95851) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(95852) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(95853) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(95854) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(95855) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  features iffi_test: (1530, 79) in 142s
+    SVM C=1.0: val acc 77.91
+    SVM C=10.0: val acc 79.87
+[iffi/svm] acc 79.02 macro-F1 79.03
+[iffi/xgb] acc 81.50 macro-F1 81.40

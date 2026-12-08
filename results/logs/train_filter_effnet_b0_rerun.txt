@@ -1,0 +1,6 @@
+[iffi_effnet_b0] 17 classes, train 7140 / val 1530 / test 1530, params 4.03M, lr 0.0003
+Python(50642) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(50683) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  epoch 1/6  loss 1.4214  val {'acc': 86.3399, 'macro_f1': 85.9425}  (300s)
+/opt/homebrew/Cellar/python@3.12/3.12.12/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 28 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

@@ -1,0 +1,14 @@
+[iffi_cnn] 17 classes, train 7140 / val 1530 / test 1530, params 1.18M, lr 0.001
+  epoch 1/12  loss 1.4986  val {'acc': 65.9477, 'macro_f1': 65.3335}  (34s)
+  epoch 2/12  loss 0.8717  val {'acc': 72.9412, 'macro_f1': 71.5438}  (24s)
+  epoch 3/12  loss 0.7276  val {'acc': 52.4837, 'macro_f1': 49.1874}  (29s)
+  epoch 4/12  loss 0.6353  val {'acc': 76.1438, 'macro_f1': 75.256}  (61s)
+  epoch 5/12  loss 0.5715  val {'acc': 70.9804, 'macro_f1': 69.5179}  (35s)
+  epoch 6/12  loss 0.5026  val {'acc': 80.3268, 'macro_f1': 79.363}  (36s)
+  epoch 7/12  loss 0.4478  val {'acc': 85.9477, 'macro_f1': 85.4626}  (35s)
+  epoch 8/12  loss 0.3995  val {'acc': 86.6013, 'macro_f1': 85.8146}  (34s)
+  epoch 9/12  loss 0.3556  val {'acc': 86.8627, 'macro_f1': 86.4404}  (34s)
+  epoch 10/12  loss 0.3147  val {'acc': 88.1699, 'macro_f1': 87.7062}  (34s)
+  epoch 11/12  loss 0.3012  val {'acc': 89.4771, 'macro_f1': 89.2749}  (34s)
+  epoch 12/12  loss 0.2853  val {'acc': 89.4771, 'macro_f1': 89.2415}  (35s)
+[iffi_cnn] TEST acc 88.56  macro-F1 88.21  top-3 98.30

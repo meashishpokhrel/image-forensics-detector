@@ -1,0 +1,32 @@
+[genimage_resnet18] params=11.18M  pretrained=True  lr=0.0002  bs=32  epochs=5  device=mps  train_batches=625
+Python(96264) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(96303) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  epoch 1/5  loss 0.2797  val {'acc': 93.05, 'f1': 93.1154, 'real_acc': 92.1, 'fake_acc': 94.0, 'n': 2000, 'auc': 0.9823, 'ap': 0.9828}  (606s)
+  epoch 2/5  loss 0.1546  val {'acc': 95.3, 'f1': 95.3465, 'real_acc': 94.3, 'fake_acc': 96.3, 'n': 2000, 'auc': 0.9881, 'ap': 0.9879}  (379s)
+  epoch 3/5  loss 0.0996  val {'acc': 95.7, 'f1': 95.7884, 'real_acc': 93.6, 'fake_acc': 97.8, 'n': 2000, 'auc': 0.9915, 'ap': 0.9906}  (350s)
+  epoch 4/5  loss 0.0500  val {'acc': 96.2, 'f1': 96.2562, 'real_acc': 94.7, 'fake_acc': 97.7, 'n': 2000, 'auc': 0.9942, 'ap': 0.9933}  (311s)
+  epoch 5/5  loss 0.0294  val {'acc': 96.65, 'f1': 96.655, 'real_acc': 96.5, 'fake_acc': 96.8, 'n': 2000, 'auc': 0.9947, 'ap': 0.9939}  (256s)
+Python(1397) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(1411) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[genimage_resnet18] stable_diffusion_v_1_4   acc 96.75  auc 0.9949  real 96.7  fake 96.8
+Python(1476) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(1485) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[genimage_resnet18] stable_diffusion_v_1_5   acc 96.00  auc 0.9933  real 95.9  fake 96.1
+Python(1538) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(1545) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[genimage_resnet18] Midjourney               acc 62.00  auc 0.7682  real 97.0  fake 27.0
+Python(1610) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(1618) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[genimage_resnet18] wukong                   acc 94.55  auc 0.9900  real 97.3  fake 91.8
+Python(1678) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(1687) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[genimage_resnet18] ADM                      acc 49.65  auc 0.5027  real 97.6  fake 1.7
+Python(1745) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(1752) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[genimage_resnet18] glide                    acc 50.95  auc 0.5986  real 97.3  fake 4.6
+Python(1806) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(1813) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[genimage_resnet18] VQDM                     acc 50.30  auc 0.5950  real 96.9  fake 3.7
+Python(1872) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Python(1881) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[genimage_resnet18] BigGAN                   acc 49.35  auc 0.5838  real 96.9  fake 1.8
