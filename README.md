@@ -1,7 +1,7 @@
 # Image Forensics Detector
 
 **A Unified Deep Learning Approach to Single-Image AI Detection and Manipulation Analysis**
-Ashish Pokhrel, Prashant Bhatta, Dinesh Poudel (Wright State University, Machine Learning final project)
+Submitted by: Ashish Pokhrel, Prashant Bhatta, Dinesh Poudel
 
 Give the system one photo and it reports three things:
 
@@ -13,46 +13,6 @@ The repository has the data-preparation scripts, every model and baseline from t
 
 ---
 
-## Repository layout
-
-```
-src/forensics/          library code
-  config.py             paths, seeds, device selection
-  data.py               datasets, transforms, fast in-memory CIFAKE batcher
-  models.py             simple CNN, ResNet-18, EfficientNet-B0, frozen CLIP encoder
-  features.py           79 hand-crafted features (colour, LBP, spectrum, noise residual, ...)
-  edits.py              parametric edits (edit dataset + robustness perturbations)
-  train_utils.py        generic training loop (binary / multiclass / regression)
-  metrics.py            accuracy, F1, AUC, macro-F1, top-k, MAE, R^2
-  gradcam.py            Grad-CAM for the qualitative figure
-  inference.py          Analyzer: runs all trained models on one image
-  plotting.py           matplotlib style for IEEE figures
-scripts/
-  prepare_cifake.py     CIFAKE parquet -> numpy splits (90k / 10k / 20k)
-  prepare_genimage.py   streams a GenImage subset from Hugging Face, JPEG-harmonised
-  prepare_iffi.py       IFFI zip -> 17 classes, split by original photo (70/15/15)
-  make_edit_dataset.py  2,000 photos x 12 random edits -> 24,000 labelled images
-  make_data_sample.py   copies a small subset of data/ into data_sample/ for submission
-  eda.py                dataset statistics, sample grid, real-vs-fake spectra
-  run_baselines.py      hand-crafted features + SVM / XGBoost (CIFAKE, GenImage, IFFI)
-  train_detector.py     CNN / ResNet-18 / EfficientNet-B0 AI-image detectors
-  clip_probe.py         CLIP linear probes (detection, filters) and ridge (edits)
-  train_filter.py       IFFI filter classifiers
-  train_edit.py         edit-strength regressors
-  robustness.py         detectors under JPEG / resize / blur / colour edits
-  robustness_xgb.py     XGBoost part of the same test, in its own process (see note in the file)
-  cross_task.py         each model on the other tasks' data (e.g. AI detector on filtered photos)
-  make_figures.py       every figure in the report + results/summary.md
-  analyze_image.py      command-line version of the web app
-  queue_experiments.sh  the GPU job queue used for the report run
-  queue_followup.sh     jobs re-run after the main queue (a memory stall and the XGBoost/PyTorch OpenMP crash)
-webapp/                 Flask app (app.py, templates/, static/)
-results/                metrics as JSON (one file per experiment) and logs
-figures/                figures used in the report
-data_sample/            small subset of every dataset plus the full split/label lists (see its README)
-checkpoints/            trained weights (not tracked by git; recreated by the scripts)
-run_all.sh              reproduces everything end to end
-Final_Project_Report.*  the final report (PDF and Word)
 ```
 
 ## Setup
@@ -121,13 +81,6 @@ All numbers are in the report (`Final_Project_Report.pdf`) and in `results/summa
 - **Edits:** the best regressor (ResNet-18 trained from scratch, which beat the ImageNet-initialized one) reaches a mean R² of 0.51. Blur and sharpening are estimated well (R² 0.79 and 0.73); the colour edits only roughly.
 - **Cross-task:** the CLIP probe calls 79% of real, unfiltered IFFI fashion photos AI-generated, against 13% for ResNet-18. This is why the web app reports "uncertain" when the two detectors disagree.
 
-## Differences from the proposal
-
-- GenImage was scaled down from 40k + 40k training and 100k test images to 10k + 10k training and 16k test images (2k per generator). The full benchmark did not fit on our hardware before the deadline.
-- IFFI turned out to have 600 photos and 16 filters, which makes 17 classes instead of the 16 in the proposal.
-- CIFAKE ResNet-18 and EfficientNet-B0 see the images up-sampled to 96 px (instead of 224 px) and train for 2-3 epochs, which keeps them trainable in 8 GB of memory and in the time we had.
-- The EfficientNet-B0 filter classifier trains with batch size 16 instead of 32; at 32 the run exhausted the 8 GB of memory and stalled.
-- The edit regressor was trained twice (ImageNet initialization and random initialization). The randomly initialized one had the lower validation error, so it is the one reported and used by the web app.
 
 ## Citation of datasets
 
