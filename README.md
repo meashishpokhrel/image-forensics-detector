@@ -1,8 +1,6 @@
 # Image Forensics Detector
 
 **A Unified Deep Learning Approach to Single-Image AI Detection and Manipulation Analysis**
-Ashish Pokhrel, Prashant Bhatta, Dinesh Poudel (Wright State University, Machine Learning final project)
-
 Give the system one photo and it reports three things:
 
 1. **How likely the image is AI-generated.** The main model is a linear probe on frozen CLIP ViT-B/32 features, and a fine-tuned ResNet-18 gives a second opinion.
@@ -13,46 +11,6 @@ The repository has the data-preparation scripts, every model and baseline from t
 
 ---
 
-## Repository layout
-
-```
-src/forensics/          library code
-  config.py             paths, seeds, device selection
-  data.py               datasets, transforms, fast in-memory CIFAKE batcher
-  models.py             simple CNN, ResNet-18, EfficientNet-B0, frozen CLIP encoder
-  features.py           79 hand-crafted features (colour, LBP, spectrum, noise residual, ...)
-  edits.py              parametric edits (edit dataset + robustness perturbations)
-  train_utils.py        generic training loop (binary / multiclass / regression)
-  metrics.py            accuracy, F1, AUC, macro-F1, top-k, MAE, R^2
-  gradcam.py            Grad-CAM for the qualitative figure
-  inference.py          Analyzer: runs all trained models on one image
-  plotting.py           matplotlib style for IEEE figures
-scripts/
-  prepare_cifake.py     CIFAKE parquet -> numpy splits (90k / 10k / 20k)
-  prepare_genimage.py   streams a GenImage subset from Hugging Face, JPEG-harmonised
-  prepare_iffi.py       IFFI zip -> 17 classes, split by original photo (70/15/15)
-  make_edit_dataset.py  2,000 photos x 12 random edits -> 24,000 labelled images
-  make_data_sample.py   copies a small subset of data/ into data_sample/ for submission
-  eda.py                dataset statistics, sample grid, real-vs-fake spectra
-  run_baselines.py      hand-crafted features + SVM / XGBoost (CIFAKE, GenImage, IFFI)
-  train_detector.py     CNN / ResNet-18 / EfficientNet-B0 AI-image detectors
-  clip_probe.py         CLIP linear probes (detection, filters) and ridge (edits)
-  train_filter.py       IFFI filter classifiers
-  train_edit.py         edit-strength regressors
-  robustness.py         detectors under JPEG / resize / blur / colour edits
-  robustness_xgb.py     XGBoost part of the same test, in its own process (see note in the file)
-  cross_task.py         each model on the other tasks' data (e.g. AI detector on filtered photos)
-  make_figures.py       every figure in the report + results/summary.md
-  analyze_image.py      command-line version of the web app
-  queue_experiments.sh  the GPU job queue used for the report run
-  queue_followup.sh     jobs re-run after the main queue (a memory stall and the XGBoost/PyTorch OpenMP crash)
-webapp/                 Flask app (app.py, templates/, static/)
-results/                metrics as JSON (one file per experiment) and logs
-figures/                figures used in the report
-data_sample/            small subset of every dataset plus the full split/label lists (see its README)
-checkpoints/            trained weights (not tracked by git; recreated by the scripts)
-run_all.sh              reproduces everything end to end
-Final_Project_Report.*  the final report (PDF and Word)
 ```
 
 ## Setup
