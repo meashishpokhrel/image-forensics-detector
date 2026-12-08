@@ -13,8 +13,6 @@ The repository has the data-preparation scripts, every model and baseline from t
 
 ---
 
-```
-
 ## Setup
 
 Tested with Python 3.12 on an Apple M3 laptop (8 GB, PyTorch MPS backend). CUDA and CPU also work, since `config.get_device()` picks whichever is available.
