@@ -1,0 +1,30 @@
+[
+  {
+    "generator": "stable_diffusion_v_1_4",
+    "label": 0,
+    "path": "stable_diffusion_v_1_4_real_00011.jpg",
+    "p_resnet": 0.0005144341266714036,
+    "p_clip": 0.14079558849334717
+  },
+  {
+    "generator": "stable_diffusion_v_1_4",
+    "label": 1,
+    "path": "stable_diffusion_v_1_4_fake_00011.jpg",
+    "p_resnet": 0.9989874958992004,
+    "p_clip": 0.45366328954696655
+  },
+  {
+    "generator": "Midjourney",
+    "label": 1,
+    "path": "Midjourney_fake_00011.jpg",
+    "p_resnet": 0.004831264261156321,
+    "p_clip": 0.24723754823207855
+  },
+  {
+    "generator": "BigGAN",
+    "label": 1,
+    "path": "BigGAN_fake_00011.jpg",
+    "p_resnet": 0.16926833987236023,
+    "p_clip": 0.000987716601230204
+  }
+]

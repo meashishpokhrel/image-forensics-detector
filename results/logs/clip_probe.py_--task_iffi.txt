@@ -1,0 +1,6 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  CLIP ViT-B-32 features iffi_train: (7140, 512) in 65s
+  CLIP ViT-B-32 features iffi_val: (1530, 512) in 26s
+  CLIP ViT-B-32 features iffi_test: (1530, 512) in 28s
+    logistic regression: best C=10.0 (val acc 61.76)
+[iffi/clip] acc 63.20  macro-F1 62.14  top3 85.03

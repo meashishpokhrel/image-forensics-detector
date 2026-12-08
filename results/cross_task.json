@@ -1,0 +1,126 @@
+{
+  "iffi_ai_rate": {
+    "1977": {
+      "clip": 56.666666666666664,
+      "resnet": 1.1111111111111112,
+      "n": 90
+    },
+    "Amaro": {
+      "clip": 67.77777777777779,
+      "resnet": 6.666666666666667,
+      "n": 90
+    },
+    "Brannan": {
+      "clip": 74.44444444444444,
+      "resnet": 12.222222222222221,
+      "n": 90
+    },
+    "Clarendon": {
+      "clip": 75.55555555555556,
+      "resnet": 17.77777777777778,
+      "n": 90
+    },
+    "Gingham": {
+      "clip": 57.77777777777777,
+      "resnet": 2.2222222222222223,
+      "n": 90
+    },
+    "He-Fe": {
+      "clip": 76.66666666666667,
+      "resnet": 18.88888888888889,
+      "n": 90
+    },
+    "Hudson": {
+      "clip": 66.66666666666666,
+      "resnet": 12.222222222222221,
+      "n": 90
+    },
+    "Lo-Fi": {
+      "clip": 77.77777777777779,
+      "resnet": 17.77777777777778,
+      "n": 90
+    },
+    "Mayfair": {
+      "clip": 68.88888888888889,
+      "resnet": 6.666666666666667,
+      "n": 90
+    },
+    "Nashville": {
+      "clip": 77.77777777777779,
+      "resnet": 38.88888888888889,
+      "n": 90
+    },
+    "Original": {
+      "clip": 78.88888888888889,
+      "resnet": 13.333333333333334,
+      "n": 90
+    },
+    "Perpetua": {
+      "clip": 63.33333333333333,
+      "resnet": 2.2222222222222223,
+      "n": 90
+    },
+    "Sutro": {
+      "clip": 57.77777777777777,
+      "resnet": 26.666666666666668,
+      "n": 90
+    },
+    "Toaster": {
+      "clip": 62.22222222222222,
+      "resnet": 1.1111111111111112,
+      "n": 90
+    },
+    "Valencia": {
+      "clip": 77.77777777777779,
+      "resnet": 11.11111111111111,
+      "n": 90
+    },
+    "Willow": {
+      "clip": 57.77777777777777,
+      "resnet": 22.22222222222222,
+      "n": 90
+    },
+    "X-ProII": {
+      "clip": 78.88888888888889,
+      "resnet": 42.22222222222222,
+      "n": 90
+    }
+  },
+  "iffi_ai_rate_clip_original": 78.88888888888889,
+  "iffi_ai_rate_clip_filtered": 68.61111111111111,
+  "iffi_ai_rate_resnet_original": 13.333333333333334,
+  "iffi_ai_rate_resnet_filtered": 15.0,
+  "imagenet_filter_pred": {
+    "Original": 51.1,
+    "Lo-Fi": 13.7,
+    "Perpetua": 12.8,
+    "He-Fe": 5.6,
+    "Gingham": 4.2,
+    "Clarendon": 3.8,
+    "Mayfair": 2.9,
+    "Hudson": 2.2,
+    "Willow": 1.2,
+    "Toaster": 0.5,
+    "Nashville": 0.4,
+    "Sutro": 0.4,
+    "Amaro": 0.3,
+    "Valencia": 0.3,
+    "1977": 0.3,
+    "X-ProII": 0.3
+  },
+  "imagenet_pred_original": 51.1,
+  "imagenet_edit_mean_abs": {
+    "brightness": 0.13673798261210324,
+    "contrast": 0.14495389622077345,
+    "saturation": 0.12779948682896794,
+    "warmth": 0.1427235438898206,
+    "sharpen": 0.02798735186830163,
+    "blur": 0.04758148128539324
+  },
+  "imagenet_edit_mean_abs_all": 0.10463062378422668,
+  "imagenet_ai_rate": {
+    "clip": 7.9,
+    "resnet": 3.3000000000000003
+  },
+  "n_imagenet": 1000
+}

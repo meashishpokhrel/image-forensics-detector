@@ -1,0 +1,6 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  CLIP ViT-B-32 features cifake_train: (90000, 512) in 866s
+  CLIP ViT-B-32 features cifake_val: (10000, 512) in 92s
+  CLIP ViT-B-32 features cifake_test: (20000, 512) in 195s
+    logistic regression: best C=100.0 (val acc 94.38)
+[cifake/clip] {'acc': 94.61, 'f1': 94.59865718007816, 'real_acc': 94.82000000000001, 'fake_acc': 94.39999999999999, 'n': 20000, 'auc': 0.9881956550000001, 'ap': 0.9884279664673743}

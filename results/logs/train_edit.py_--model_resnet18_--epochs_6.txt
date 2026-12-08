@@ -1,0 +1,12 @@
+[edits_resnet18] train 16800 / val 3600 / test 3600, params 11.18M, lr 0.0003
+  epoch 1/6  loss 0.1075  val {'mae_mean': 0.1915, 'r2_mean': 0.4681}  (242s)
+  epoch 2/6  loss 0.0551  val {'mae_mean': 0.1994, 'r2_mean': 0.4354}  (247s)
+  epoch 3/6  loss 0.0433  val {'mae_mean': 0.2012, 'r2_mean': 0.413}  (254s)
+  epoch 4/6  loss 0.0325  val {'mae_mean': 0.1995, 'r2_mean': 0.4117}  (256s)
+  epoch 5/6  loss 0.0252  val {'mae_mean': 0.2068, 'r2_mean': 0.371}  (257s)
+  epoch 6/6  loss 0.0209  val {'mae_mean': 0.2062, 'r2_mean': 0.3729}  (261s)
+/Users/ashish/AshishMac/WSU/Courses/Machine Learning/Final Project/image-forensics-detector/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+/Users/ashish/AshishMac/WSU/Courses/Machine Learning/Final Project/image-forensics-detector/.venv/lib/python3.12/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+[edits_resnet18] TEST MAE 0.1915  R2 0.466  brightness:0.237/0.40  contrast:0.230/0.36  saturation:0.266/0.22  warmth:0.238/0.31  sharpen:0.094/0.71  blur:0.084/0.79

@@ -1,0 +1,12 @@
+[iffi_resnet18] 17 classes, train 7140 / val 1530 / test 1530, params 11.19M, lr 0.0003
+  epoch 1/10  loss 1.1576  val {'acc': 84.5752, 'macro_f1': 84.2626}  (77s)
+  epoch 2/10  loss 0.3262  val {'acc': 85.0327, 'macro_f1': 84.6139}  (115s)
+  epoch 3/10  loss 0.2071  val {'acc': 85.6209, 'macro_f1': 85.583}  (101s)
+  epoch 4/10  loss 0.1638  val {'acc': 89.6732, 'macro_f1': 89.5381}  (98s)
+  epoch 5/10  loss 0.1003  val {'acc': 91.8954, 'macro_f1': 91.7954}  (97s)
+  epoch 6/10  loss 0.0694  val {'acc': 91.7647, 'macro_f1': 91.6025}  (100s)
+  epoch 7/10  loss 0.0395  val {'acc': 93.5948, 'macro_f1': 93.5235}  (101s)
+  epoch 8/10  loss 0.0324  val {'acc': 92.7451, 'macro_f1': 92.6066}  (103s)
+  epoch 9/10  loss 0.0217  val {'acc': 93.9869, 'macro_f1': 93.9592}  (99s)
+  epoch 10/10  loss 0.0195  val {'acc': 93.8562, 'macro_f1': 93.7832}  (101s)
+[iffi_resnet18] TEST acc 94.18  macro-F1 94.18  top-3 99.28

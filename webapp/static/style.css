@@ -1,0 +1,39 @@
+:root {
+  --bg: #fafaf9; --fg: #1c1c1e; --muted: #6b6b70; --line: #dedee2;
+  --accent: #2f5fd0; --real: #2e8b57; --fake: #c2410c; --card: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #151517; --fg: #ececef; --muted: #9a9aa2; --line: #2e2e33; --card: #1d1d20; --accent: #7aa2ff; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 920px; margin: 0 auto; padding: 32px 20px 48px; }
+h1 { margin: 0 0 4px; font-size: 28px; }
+h2 { font-size: 17px; margin: 20px 0 8px; }
+.sub, .small { color: var(--muted); }
+.small { font-size: 13px; }
+form { display: flex; gap: 12px; margin: 24px 0 8px; flex-wrap: wrap; }
+.drop { flex: 1; min-width: 240px; border: 2px dashed var(--line); border-radius: 10px; padding: 18px; cursor: pointer; background: var(--card); }
+.drop.over { border-color: var(--accent); }
+.drop input { display: none; }
+button { background: var(--accent); color: #fff; border: 0; border-radius: 10px; padding: 0 26px; font-size: 16px; cursor: pointer; min-height: 48px; }
+button:disabled { opacity: .45; cursor: default; }
+.grid { display: grid; grid-template-columns: 280px 1fr; gap: 28px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+@media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+figure { margin: 0; }
+figure img { width: 100%; border-radius: 8px; display: block; }
+figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; }
+.verdict { font-size: 20px; font-weight: 600; margin: 0 0 6px; }
+.meter { height: 12px; background: var(--line); border-radius: 6px; overflow: hidden; }
+.meter div { height: 100%; }
+.meter .fake { background: var(--fake); }
+.meter .real { background: var(--real); }
+table { border-collapse: collapse; width: 100%; }
+th { text-align: left; font-weight: 500; width: 100px; padding: 3px 0; text-transform: capitalize; }
+td.num { width: 56px; font-variant-numeric: tabular-nums; text-align: right; padding-right: 10px; }
+td.track { position: relative; height: 22px; }
+td.track::before { content: ""; position: absolute; left: 0; right: 0; top: 10px; height: 2px; background: var(--line); }
+td.track.centered::after { content: ""; position: absolute; left: 50%; top: 5px; width: 1px; height: 12px; background: var(--muted); }
+td.track span { position: absolute; top: 7px; height: 8px; background: var(--accent); border-radius: 4px; }
+ol { padding-left: 20px; margin: 0; }
+footer { margin-top: 28px; }

@@ -1,0 +1,3 @@
+train: 16800 images (1400 photos, 2596 untouched)
+val: 3600 images (300 photos, 561 untouched)
+test: 3600 images (300 photos, 569 untouched)

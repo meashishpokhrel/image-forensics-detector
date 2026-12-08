@@ -1,0 +1,4 @@
+[cifake_effnet_b0] params=4.01M  pretrained=True  lr=0.0003  bs=64  epochs=2  device=mps  train_batches=1407
+  epoch 1/2  loss 0.1376  val {'acc': 97.88, 'f1': 97.8855, 'real_acc': 97.62, 'fake_acc': 98.14, 'n': 10000, 'auc': 0.9982, 'ap': 0.9982}  (395s)
+  epoch 2/2  loss 0.0465  val {'acc': 98.23, 'f1': 98.2341, 'real_acc': 98.0, 'fake_acc': 98.46, 'n': 10000, 'auc': 0.9988, 'ap': 0.9988}  (389s)
+[cifake_effnet_b0] TEST {'acc': 98.37, 'f1': 98.37325349301396, 'real_acc': 98.17, 'fake_acc': 98.57000000000001, 'n': 20000, 'auc': 0.9986584599999999, 'ap': 0.9986369573605067}

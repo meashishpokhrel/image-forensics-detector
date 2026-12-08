@@ -1,0 +1,143 @@
+{
+  "tag": "genimage_effnet_b0",
+  "model": "effnet_b0",
+  "pretrained": true,
+  "lr": 0.0002,
+  "batch_size": 32,
+  "epochs": 3,
+  "weight_decay": 0.0001,
+  "train_time_s": 1321.1373801231384,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.23751572095155715,
+      "val": {
+        "acc": 96.45,
+        "f1": 96.4623816641754,
+        "real_acc": 96.1,
+        "fake_acc": 96.8,
+        "n": 2000,
+        "auc": 0.9955639999999999,
+        "ap": 0.9958827646562178
+      },
+      "time_s": 473.1722238063812
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.08172431203201413,
+      "val": {
+        "acc": 97.0,
+        "f1": 97.0059880239521,
+        "real_acc": 96.8,
+        "fake_acc": 97.2,
+        "n": 2000,
+        "auc": 0.996381,
+        "ap": 0.996241315092384
+      },
+      "time_s": 421.6378092765808
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.04698290273621678,
+      "val": {
+        "acc": 97.1,
+        "f1": 97.12301587301587,
+        "real_acc": 96.3,
+        "fake_acc": 97.89999999999999,
+        "n": 2000,
+        "auc": 0.997283,
+        "ap": 0.997263458307896
+      },
+      "time_s": 425.8513488769531
+    }
+  ],
+  "params_m": 4.008829,
+  "test": {
+    "stable_diffusion_v_1_4": {
+      "acc": 97.65,
+      "f1": 97.66749379652605,
+      "real_acc": 96.89999999999999,
+      "fake_acc": 98.4,
+      "n": 2000,
+      "auc": 0.9966419999999999,
+      "ap": 0.9964769745055156
+    },
+    "stable_diffusion_v_1_5": {
+      "acc": 98.1,
+      "f1": 98.1094527363184,
+      "real_acc": 97.6,
+      "fake_acc": 98.6,
+      "n": 2000,
+      "auc": 0.9973369999999999,
+      "ap": 0.9971305117531215
+    },
+    "Midjourney": {
+      "acc": 67.7,
+      "f1": 54.57102672292545,
+      "real_acc": 96.6,
+      "fake_acc": 38.800000000000004,
+      "n": 2000,
+      "auc": 0.8373489999999999,
+      "ap": 0.8493573292494292
+    },
+    "wukong": {
+      "acc": 94.75,
+      "f1": 94.71565173628585,
+      "real_acc": 95.39999999999999,
+      "fake_acc": 94.1,
+      "n": 2000,
+      "auc": 0.9902549999999999,
+      "ap": 0.990607038924416
+    },
+    "ADM": {
+      "acc": 49.8,
+      "f1": 5.639097744360902,
+      "real_acc": 96.6,
+      "fake_acc": 3.0,
+      "n": 2000,
+      "auc": 0.5048980000000001,
+      "ap": 0.506353330435835
+    },
+    "glide": {
+      "acc": 52.5,
+      "f1": 14.721723518850988,
+      "real_acc": 96.8,
+      "fake_acc": 8.200000000000001,
+      "n": 2000,
+      "auc": 0.627515,
+      "ap": 0.612457695972115
+    },
+    "VQDM": {
+      "acc": 49.3,
+      "f1": 1.9342359767891684,
+      "real_acc": 97.6,
+      "fake_acc": 1.0,
+      "n": 2000,
+      "auc": 0.480629,
+      "ap": 0.46989456484946
+    },
+    "BigGAN": {
+      "acc": 48.6,
+      "f1": 0.1941747572815534,
+      "real_acc": 97.1,
+      "fake_acc": 0.1,
+      "n": 2000,
+      "auc": 0.417276,
+      "ap": 0.42763744624454714
+    }
+  },
+  "log": [
+    "[genimage_effnet_b0] params=4.01M  pretrained=True  lr=0.0002  bs=32  epochs=3  device=mps  train_batches=625",
+    "  epoch 1/3  loss 0.2375  val {'acc': 96.45, 'f1': 96.4624, 'real_acc': 96.1, 'fake_acc': 96.8, 'n': 2000, 'auc': 0.9956, 'ap': 0.9959}  (473s)",
+    "  epoch 2/3  loss 0.0817  val {'acc': 97.0, 'f1': 97.006, 'real_acc': 96.8, 'fake_acc': 97.2, 'n': 2000, 'auc': 0.9964, 'ap': 0.9962}  (422s)",
+    "  epoch 3/3  loss 0.0470  val {'acc': 97.1, 'f1': 97.123, 'real_acc': 96.3, 'fake_acc': 97.9, 'n': 2000, 'auc': 0.9973, 'ap': 0.9973}  (426s)",
+    "[genimage_effnet_b0] stable_diffusion_v_1_4   acc 97.65  auc 0.9966  real 96.9  fake 98.4",
+    "[genimage_effnet_b0] stable_diffusion_v_1_5   acc 98.10  auc 0.9973  real 97.6  fake 98.6",
+    "[genimage_effnet_b0] Midjourney               acc 67.70  auc 0.8373  real 96.6  fake 38.8",
+    "[genimage_effnet_b0] wukong                   acc 94.75  auc 0.9903  real 95.4  fake 94.1",
+    "[genimage_effnet_b0] ADM                      acc 49.80  auc 0.5049  real 96.6  fake 3.0",
+    "[genimage_effnet_b0] glide                    acc 52.50  auc 0.6275  real 96.8  fake 8.2",
+    "[genimage_effnet_b0] VQDM                     acc 49.30  auc 0.4806  real 97.6  fake 1.0",
+    "[genimage_effnet_b0] BigGAN                   acc 48.60  auc 0.4173  real 97.1  fake 0.1"
+  ]
+}

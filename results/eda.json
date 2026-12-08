@@ -1,0 +1,160 @@
+{
+  "cifake": {
+    "train": {
+      "n": 90000,
+      "ai": 45000,
+      "real": 45000
+    },
+    "val": {
+      "n": 10000,
+      "ai": 5000,
+      "real": 5000
+    },
+    "test": {
+      "n": 20000,
+      "ai": 10000,
+      "real": 10000
+    }
+  },
+  "genimage": {
+    "train": {
+      "n": 20000,
+      "ai": 10000
+    },
+    "val": {
+      "n": 2000,
+      "ai": 1000
+    },
+    "test": {
+      "stable_diffusion_v_1_4": 2000,
+      "stable_diffusion_v_1_5": 2000,
+      "Midjourney": 2000,
+      "wukong": 2000,
+      "ADM": 2000,
+      "glide": 2000,
+      "VQDM": 2000,
+      "BigGAN": 2000
+    }
+  },
+  "iffi": {
+    "train": 7140,
+    "val": 1530,
+    "test": 1530,
+    "classes": [
+      "1977",
+      "Amaro",
+      "Brannan",
+      "Clarendon",
+      "Gingham",
+      "He-Fe",
+      "Hudson",
+      "Lo-Fi",
+      "Mayfair",
+      "Nashville",
+      "Original",
+      "Perpetua",
+      "Sutro",
+      "Toaster",
+      "Valencia",
+      "Willow",
+      "X-ProII"
+    ]
+  },
+  "edits": {
+    "train": 16800,
+    "val": 3600,
+    "test": 3600
+  },
+  "color_stats": {
+    "CIFAKE": {
+      "real": {
+        "saturation_mean": 0.270498717064951,
+        "value_mean": 0.539002316942402
+      },
+      "fake": {
+        "saturation_mean": 0.3633195274203431,
+        "value_mean": 0.5013769435508578
+      }
+    },
+    "stable_diffusion_v_1_4": {
+      "real": {
+        "saturation_mean": 0.3093413775574927,
+        "value_mean": 0.5355366894591089
+      },
+      "fake": {
+        "saturation_mean": 0.34872386782777076,
+        "value_mean": 0.5048068907494639
+      }
+    },
+    "stable_diffusion_v_1_5": {
+      "real": {
+        "saturation_mean": 0.3194146535536822,
+        "value_mean": 0.5205902401793238
+      },
+      "fake": {
+        "saturation_mean": 0.3460888588101256,
+        "value_mean": 0.5141263239243452
+      }
+    },
+    "Midjourney": {
+      "real": {
+        "saturation_mean": 0.3333113763846603,
+        "value_mean": 0.5130662464815028
+      },
+      "fake": {
+        "saturation_mean": 0.3459146047853956,
+        "value_mean": 0.5028801903818169
+      }
+    },
+    "wukong": {
+      "real": {
+        "saturation_mean": 0.3151842998429841,
+        "value_mean": 0.5160644143796435
+      },
+      "fake": {
+        "saturation_mean": 0.3829268589393765,
+        "value_mean": 0.529638806960162
+      }
+    },
+    "ADM": {
+      "real": {
+        "saturation_mean": 0.32509717649572034,
+        "value_mean": 0.5173551493626015
+      },
+      "fake": {
+        "saturation_mean": 0.3219354037116555,
+        "value_mean": 0.5291529313629749
+      }
+    },
+    "glide": {
+      "real": {
+        "saturation_mean": 0.3293139142803117,
+        "value_mean": 0.5138168996175131
+      },
+      "fake": {
+        "saturation_mean": 0.3456118047377642,
+        "value_mean": 0.5569430749930587
+      }
+    },
+    "VQDM": {
+      "real": {
+        "saturation_mean": 0.3348906417547488,
+        "value_mean": 0.5100054976519417
+      },
+      "fake": {
+        "saturation_mean": 0.3788411779964671,
+        "value_mean": 0.5271018750059839
+      }
+    },
+    "BigGAN": {
+      "real": {
+        "saturation_mean": 0.3266116599288641,
+        "value_mean": 0.5380668089623545
+      },
+      "fake": {
+        "saturation_mean": 0.37675701006721046,
+        "value_mean": 0.5470367724848729
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+clean {'resnet18': 'acc 96.8 auc 0.995 real 97 fake 97', 'effnet_b0': 'acc 97.7 auc 0.997 real 97 fake 98', 'clip': 'acc 92.3 auc 0.978 real 92 fake 93'}
+jpeg_q90 {'resnet18': 'acc 95.0 auc 0.994 real 98 fake 92', 'effnet_b0': 'acc 95.2 auc 0.996 real 99 fake 91', 'clip': 'acc 79.7 auc 0.964 real 98 fake 61'}
+jpeg_q75 {'resnet18': 'acc 92.2 auc 0.989 real 98 fake 86', 'effnet_b0': 'acc 91.5 auc 0.989 real 98 fake 85', 'clip': 'acc 81.8 auc 0.951 real 96 fake 67'}
+jpeg_q50 {'resnet18': 'acc 82.1 auc 0.976 real 99 fake 65', 'effnet_b0': 'acc 79.9 auc 0.976 real 99 fake 61', 'clip': 'acc 69.6 auc 0.938 real 99 fake 40'}
+resize_0.5 {'resnet18': 'acc 77.2 auc 0.971 real 99 fake 55', 'effnet_b0': 'acc 82.5 auc 0.972 real 99 fake 66', 'clip': 'acc 83.1 auc 0.955 real 96 fake 70'}
+blur_s1 {'resnet18': 'acc 79.0 auc 0.968 real 99 fake 59', 'effnet_b0': 'acc 86.9 auc 0.974 real 98 fake 75', 'clip': 'acc 84.9 auc 0.955 real 95 fake 75'}
+sharpen {'resnet18': 'acc 93.3 auc 0.984 real 93 fake 94', 'effnet_b0': 'acc 94.5 auc 0.988 real 95 fake 94', 'clip': 'acc 78.6 auc 0.926 real 96 fake 61'}
+brightness+ {'resnet18': 'acc 92.5 auc 0.990 real 98 fake 87', 'effnet_b0': 'acc 95.8 auc 0.995 real 99 fake 93', 'clip': 'acc 90.0 auc 0.965 real 91 fake 89'}
+contrast+ {'resnet18': 'acc 94.8 auc 0.989 real 94 fake 95', 'effnet_b0': 'acc 96.5 auc 0.994 real 96 fake 97', 'clip': 'acc 88.6 auc 0.958 real 86 fake 92'}
+saturation+ {'resnet18': 'acc 96.5 auc 0.994 real 97 fake 96', 'effnet_b0': 'acc 97.7 auc 0.997 real 98 fake 97', 'clip': 'acc 88.1 auc 0.956 real 91 fake 86'}
+warm {'resnet18': 'acc 96.3 auc 0.994 real 97 fake 96', 'effnet_b0': 'acc 97.2 auc 0.996 real 97 fake 98', 'clip': 'acc 88.6 auc 0.966 real 82 fake 95'}
+Python(57560) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+[xgb] clean        acc 89.8  auc 0.961
+[xgb] jpeg_q90     acc 86.3  auc 0.951
+[xgb] jpeg_q75     acc 86.4  auc 0.940
+[xgb] jpeg_q50     acc 81.8  auc 0.897
+[xgb] resize_0.5   acc 52.4  auc 0.907
+[xgb] blur_s1      acc 53.0  auc 0.900
+[xgb] sharpen      acc 78.2  auc 0.881
+[xgb] brightness+  acc 66.3  auc 0.881
+[xgb] contrast+    acc 82.4  auc 0.901
+[xgb] saturation+  acc 87.8  auc 0.948
+[xgb] warm         acc 86.8  auc 0.948

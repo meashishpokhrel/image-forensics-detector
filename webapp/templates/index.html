@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Image Forensics Detector</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Image Forensics Detector</h1>
+    <p class="sub">Upload one photo. The app estimates whether it was AI-generated, how much it was edited, and which Instagram filter (if any) was applied.</p>
+  </header>
+
+  <form id="form">
+    <label class="drop" id="drop">
+      <input type="file" id="file" name="image" accept="image/*">
+      <span id="droptext">Click to choose an image, or drop it here</span>
+    </label>
+    <button type="submit" id="go" disabled>Analyze</button>
+  </form>
+
+  <p id="status" role="status"></p>
+
+  <section id="results" hidden>
+    <div class="grid">
+      <figure>
+        <img id="preview" alt="Uploaded image after the 256 px center crop the models see">
+        <figcaption>What the models see (256 px center crop)</figcaption>
+      </figure>
+      <div>
+        <h2>AI-generated?</h2>
+        <p id="verdict" class="verdict"></p>
+        <div class="meter"><div id="aibar"></div></div>
+        <p class="small" id="aidetail"></p>
+
+        <h2>Estimated edits</h2>
+        <table id="edits"></table>
+        <p class="small">Brightness, contrast, saturation and warmth go from &minus;1 (reduced) to +1 (increased). Sharpen and blur go from 0 to 1.</p>
+
+        <h2>Most likely filter</h2>
+        <ol id="filters"></ol>
+      </div>
+    </div>
+    <p class="small" id="timing"></p>
+  </section>
+
+  <footer>
+    <p class="small">Models loaded: {{ ', '.join(available.keys()) if available else 'none' }}. These are research models trained on GenImage (SD v1.4), IFFI and a synthetic edit dataset; treat the output as a hint, not proof. A low AI score only means the image does not resemble the generators seen in training; the detector misses most images from generators unlike Stable Diffusion.</p>
+  </footer>
+</main>
+<script>
+const file = document.getElementById('file');
+const go = document.getElementById('go');
+const statusEl = document.getElementById('status');
+const drop = document.getElementById('drop');
+
+file.addEventListener('change', () => {
+  go.disabled = !file.files.length;
+  document.getElementById('droptext').textContent = file.files.length ? file.files[0].name : 'Click to choose an image, or drop it here';
+});
+drop.addEventListener('dragover', e => { e.preventDefault(); drop.classList.add('over'); });
+drop.addEventListener('dragleave', () => drop.classList.remove('over'));
+drop.addEventListener('drop', e => {
+  e.preventDefault(); drop.classList.remove('over');
+  file.files = e.dataTransfer.files; file.dispatchEvent(new Event('change'));
+});
+
+function signed(v) { return (v >= 0 ? '+' : '') + v.toFixed(2); }
+
+document.getElementById('form').addEventListener('submit', async e => {
+  e.preventDefault();
+  if (!file.files.length) return;
+  go.disabled = true;
+  statusEl.textContent = 'Analyzing…';
+  const fd = new FormData(); fd.append('image', file.files[0]);
+  try {
+    const r = await fetch('/analyze', { method: 'POST', body: fd });
+    const d = await r.json();
+    if (!r.ok) throw new Error(d.error || 'Request failed');
+    show(d);
+    statusEl.textContent = '';
+  } catch (err) {
+    statusEl.textContent = 'Error: ' + err.message;
+  } finally { go.disabled = false; }
+});
+
+function show(d) {
+  document.getElementById('results').hidden = false;
+  document.getElementById('preview').src = d.preview;
+  if (d.ai_prob !== undefined) {
+    const pct = Math.round(100 * d.ai_prob);
+    document.getElementById('verdict').textContent = `${pct}% — ${d.verdict}`;
+    const bar = document.getElementById('aibar');
+    bar.style.width = pct + '%';
+    bar.className = d.ai_prob >= 0.5 ? 'fake' : 'real';
+    const parts = [];
+    if (d.ai_prob_clip !== undefined) parts.push(`CLIP probe ${(100 * d.ai_prob_clip).toFixed(1)}%`);
+    if (d.ai_prob_resnet !== undefined) parts.push(`ResNet-18 ${(100 * d.ai_prob_resnet).toFixed(1)}%`);
+    document.getElementById('aidetail').textContent = parts.join(' · ');
+  }
+  const t = document.getElementById('edits'); t.innerHTML = '';
+  if (d.edits) for (const [k, v] of Object.entries(d.edits)) {
+    const unsigned = k === 'sharpen' || k === 'blur';
+    const left = unsigned ? 0 : 50 + Math.min(0, v) * 50;
+    const width = unsigned ? v * 100 : Math.abs(v) * 50;
+    t.insertAdjacentHTML('beforeend', `<tr><th>${k}</th><td class="num">${unsigned ? v.toFixed(2) : signed(v)}</td>
+      <td class="track${unsigned ? '' : ' centered'}"><span style="left:${left}%;width:${width}%"></span></td></tr>`);
+  }
+  const ol = document.getElementById('filters'); ol.innerHTML = '';
+  if (d.filters) for (const f of d.filters) ol.insertAdjacentHTML('beforeend', `<li>${f.name} <span class="small">${(100 * f.prob).toFixed(1)}%</span></li>`);
+  document.getElementById('timing').textContent = `Inference time: ${d.seconds}s`;
+}
+</script>
+</body>
+</html>

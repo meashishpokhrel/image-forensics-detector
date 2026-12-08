@@ -1,0 +1,173 @@
+{
+  "tag": "genimage_resnet18_scratch",
+  "model": "resnet18",
+  "pretrained": false,
+  "lr": 0.001,
+  "batch_size": 32,
+  "epochs": 5,
+  "weight_decay": 0.0001,
+  "train_time_s": 1296.5791099071503,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.4833090354919434,
+      "val": {
+        "acc": 80.0,
+        "f1": 78.51772287862514,
+        "real_acc": 86.9,
+        "fake_acc": 73.1,
+        "n": 2000,
+        "auc": 0.8894649999999998,
+        "ap": 0.8908543288896884
+      },
+      "time_s": 257.63235783576965
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.41383007912635805,
+      "val": {
+        "acc": 83.39999999999999,
+        "f1": 82.92181069958848,
+        "real_acc": 86.2,
+        "fake_acc": 80.60000000000001,
+        "n": 2000,
+        "auc": 0.915885,
+        "ap": 0.9156532635213553
+      },
+      "time_s": 262.69779920578003
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3848165931224823,
+      "val": {
+        "acc": 83.05,
+        "f1": 82.14849921011059,
+        "real_acc": 88.1,
+        "fake_acc": 78.0,
+        "n": 2000,
+        "auc": 0.921567,
+        "ap": 0.919940087230554
+      },
+      "time_s": 253.95770978927612
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.35275803735256195,
+      "val": {
+        "acc": 85.0,
+        "f1": 84.6938775510204,
+        "real_acc": 87.0,
+        "fake_acc": 83.0,
+        "n": 2000,
+        "auc": 0.9317920000000001,
+        "ap": 0.9301554733575607
+      },
+      "time_s": 262.16236090660095
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.33068856284618375,
+      "val": {
+        "acc": 85.9,
+        "f1": 85.71428571428571,
+        "real_acc": 87.2,
+        "fake_acc": 84.6,
+        "n": 2000,
+        "auc": 0.938515,
+        "ap": 0.9388084818199607
+      },
+      "time_s": 259.78430581092834
+    }
+  ],
+  "params_m": 11.177025,
+  "test": {
+    "stable_diffusion_v_1_4": {
+      "acc": 84.95,
+      "f1": 84.7749114820435,
+      "real_acc": 86.1,
+      "fake_acc": 83.8,
+      "n": 2000,
+      "auc": 0.932118,
+      "ap": 0.9339966247219192
+    },
+    "stable_diffusion_v_1_5": {
+      "acc": 86.1,
+      "f1": 86.03015075376884,
+      "real_acc": 86.6,
+      "fake_acc": 85.6,
+      "n": 2000,
+      "auc": 0.9323570000000001,
+      "ap": 0.9332941586307495
+    },
+    "Midjourney": {
+      "acc": 51.2,
+      "f1": 25.948406676783005,
+      "real_acc": 85.3,
+      "fake_acc": 17.1,
+      "n": 2000,
+      "auc": 0.463118,
+      "ap": 0.5012095077142722
+    },
+    "wukong": {
+      "acc": 86.25,
+      "f1": 86.22934401602403,
+      "real_acc": 86.4,
+      "fake_acc": 86.1,
+      "n": 2000,
+      "auc": 0.9325699999999999,
+      "ap": 0.9291822910904651
+    },
+    "ADM": {
+      "acc": 47.5,
+      "f1": 11.912751677852349,
+      "real_acc": 87.9,
+      "fake_acc": 7.1,
+      "n": 2000,
+      "auc": 0.485203,
+      "ap": 0.46572653110321527
+    },
+    "glide": {
+      "acc": 53.900000000000006,
+      "f1": 29.61832061068702,
+      "real_acc": 88.4,
+      "fake_acc": 19.400000000000002,
+      "n": 2000,
+      "auc": 0.4615929999999999,
+      "ap": 0.5341486883076522
+    },
+    "VQDM": {
+      "acc": 48.75,
+      "f1": 17.40531829170024,
+      "real_acc": 86.7,
+      "fake_acc": 10.8,
+      "n": 2000,
+      "auc": 0.44127399999999994,
+      "ap": 0.46624937507118247
+    },
+    "BigGAN": {
+      "acc": 49.95,
+      "f1": 20.11173184357542,
+      "real_acc": 87.3,
+      "fake_acc": 12.6,
+      "n": 2000,
+      "auc": 0.496461,
+      "ap": 0.5049301228240223
+    }
+  },
+  "log": [
+    "[genimage_resnet18_scratch] params=11.18M  pretrained=False  lr=0.001  bs=32  epochs=5  device=mps  train_batches=625",
+    "  epoch 1/5  loss 0.4833  val {'acc': 80.0, 'f1': 78.5177, 'real_acc': 86.9, 'fake_acc': 73.1, 'n': 2000, 'auc': 0.8895, 'ap': 0.8909}  (258s)",
+    "  epoch 2/5  loss 0.4138  val {'acc': 83.4, 'f1': 82.9218, 'real_acc': 86.2, 'fake_acc': 80.6, 'n': 2000, 'auc': 0.9159, 'ap': 0.9157}  (263s)",
+    "  epoch 3/5  loss 0.3848  val {'acc': 83.05, 'f1': 82.1485, 'real_acc': 88.1, 'fake_acc': 78.0, 'n': 2000, 'auc': 0.9216, 'ap': 0.9199}  (254s)",
+    "  epoch 4/5  loss 0.3528  val {'acc': 85.0, 'f1': 84.6939, 'real_acc': 87.0, 'fake_acc': 83.0, 'n': 2000, 'auc': 0.9318, 'ap': 0.9302}  (262s)",
+    "  epoch 5/5  loss 0.3307  val {'acc': 85.9, 'f1': 85.7143, 'real_acc': 87.2, 'fake_acc': 84.6, 'n': 2000, 'auc': 0.9385, 'ap': 0.9388}  (260s)",
+    "[genimage_resnet18_scratch] stable_diffusion_v_1_4   acc 84.95  auc 0.9321  real 86.1  fake 83.8",
+    "[genimage_resnet18_scratch] stable_diffusion_v_1_5   acc 86.10  auc 0.9324  real 86.6  fake 85.6",
+    "[genimage_resnet18_scratch] Midjourney               acc 51.20  auc 0.4631  real 85.3  fake 17.1",
+    "[genimage_resnet18_scratch] wukong                   acc 86.25  auc 0.9326  real 86.4  fake 86.1",
+    "[genimage_resnet18_scratch] ADM                      acc 47.50  auc 0.4852  real 87.9  fake 7.1",
+    "[genimage_resnet18_scratch] glide                    acc 53.90  auc 0.4616  real 88.4  fake 19.4",
+    "[genimage_resnet18_scratch] VQDM                     acc 48.75  auc 0.4413  real 86.7  fake 10.8",
+    "[genimage_resnet18_scratch] BigGAN                   acc 49.95  auc 0.4965  real 87.3  fake 12.6"
+  ]
+}

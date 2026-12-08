@@ -1,0 +1,8 @@
+[edits_resnet18_scratch] train 16800 / val 3600 / test 3600, params 11.18M, lr 0.001
+  epoch 1/6  loss 0.1074  val {'mae_mean': 0.2088, 'r2_mean': 0.2422}  (232s)
+  epoch 2/6  loss 0.0859  val {'mae_mean': 0.2091, 'r2_mean': 0.2637}  (224s)
+  epoch 3/6  loss 0.0777  val {'mae_mean': 0.1953, 'r2_mean': 0.4066}  (221s)
+  epoch 4/6  loss 0.0697  val {'mae_mean': 0.2019, 'r2_mean': 0.379}  (220s)
+  epoch 5/6  loss 0.0629  val {'mae_mean': 0.1739, 'r2_mean': 0.4987}  (305s)
+  epoch 6/6  loss 0.0574  val {'mae_mean': 0.1687, 'r2_mean': 0.5155}  (356s)
+[edits_resnet18_scratch] TEST MAE 0.1686  R2 0.513  brightness:0.205/0.48  contrast:0.206/0.44  saturation:0.261/0.19  warmth:0.207/0.45  sharpen:0.066/0.73  blur:0.065/0.79

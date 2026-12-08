@@ -1,0 +1,14 @@
+[genimage_resnet18_scratch] params=11.18M  pretrained=False  lr=0.001  bs=32  epochs=5  device=mps  train_batches=625
+  epoch 1/5  loss 0.4833  val {'acc': 80.0, 'f1': 78.5177, 'real_acc': 86.9, 'fake_acc': 73.1, 'n': 2000, 'auc': 0.8895, 'ap': 0.8909}  (258s)
+  epoch 2/5  loss 0.4138  val {'acc': 83.4, 'f1': 82.9218, 'real_acc': 86.2, 'fake_acc': 80.6, 'n': 2000, 'auc': 0.9159, 'ap': 0.9157}  (263s)
+  epoch 3/5  loss 0.3848  val {'acc': 83.05, 'f1': 82.1485, 'real_acc': 88.1, 'fake_acc': 78.0, 'n': 2000, 'auc': 0.9216, 'ap': 0.9199}  (254s)
+  epoch 4/5  loss 0.3528  val {'acc': 85.0, 'f1': 84.6939, 'real_acc': 87.0, 'fake_acc': 83.0, 'n': 2000, 'auc': 0.9318, 'ap': 0.9302}  (262s)
+  epoch 5/5  loss 0.3307  val {'acc': 85.9, 'f1': 85.7143, 'real_acc': 87.2, 'fake_acc': 84.6, 'n': 2000, 'auc': 0.9385, 'ap': 0.9388}  (260s)
+[genimage_resnet18_scratch] stable_diffusion_v_1_4   acc 84.95  auc 0.9321  real 86.1  fake 83.8
+[genimage_resnet18_scratch] stable_diffusion_v_1_5   acc 86.10  auc 0.9324  real 86.6  fake 85.6
+[genimage_resnet18_scratch] Midjourney               acc 51.20  auc 0.4631  real 85.3  fake 17.1
+[genimage_resnet18_scratch] wukong                   acc 86.25  auc 0.9326  real 86.4  fake 86.1
+[genimage_resnet18_scratch] ADM                      acc 47.50  auc 0.4852  real 87.9  fake 7.1
+[genimage_resnet18_scratch] glide                    acc 53.90  auc 0.4616  real 88.4  fake 19.4
+[genimage_resnet18_scratch] VQDM                     acc 48.75  auc 0.4413  real 86.7  fake 10.8
+[genimage_resnet18_scratch] BigGAN                   acc 49.95  auc 0.4965  real 87.3  fake 12.6
